@@ -1,0 +1,30 @@
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# ---- Secrets: never commit these ----
+.env
+.env.*
+!.env.example
+
+# ---- Backend (Maven / Java) ----
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+hs_err_pid*
+
+# ---- Web (Node / Vite) ----
+node_modules/
+web/dist/
+web/coverage/
+*.tsbuildinfo
+npm-debug.log*
+
+# ---- Vercel ----
+.vercel
